@@ -12,3 +12,5 @@ Se sirven con jsDelivr: `https://cdn.jsdelivr.net/gh/contactof281/fluffy-assets@
 Ojo: jsDelivr no sirve repos de GitHub de más de 50 MB ni archivos de más de 20 MB.
 - `ruffpad-pro/rp-*.webp` — fotos de las secciones de la ficha del RuffPad Pro (800×800).
 - `ruffpad-pro/videos/` — 3 videos del carrusel de la ficha del RuffPad Pro (MP4 540×960, H.264) con su portada WebP del mismo nombre.
+- `ruffpad-pro/galeria/` — 9 fotos de la galería del RuffPad Pro (1080×1080 JPG), fuente para cargarlas en el producto.
+- `ruffpad-pro/rp-al-detalle.webp` — foto numerada de la sección "Al detalle".
