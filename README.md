@@ -10,3 +10,5 @@ Se sirven con jsDelivr: `https://cdn.jsdelivr.net/gh/contactof281/fluffy-assets@
 - `michipad/videos/` — 7 videos del carrusel de la ficha del MichiPad (MP4 540×960, H.264) con su portada WebP del mismo nombre.
 
 Ojo: jsDelivr no sirve repos de GitHub de más de 50 MB ni archivos de más de 20 MB.
+- `ruffpad-pro/rp-*.webp` — fotos de las secciones de la ficha del RuffPad Pro (800×800).
+- `ruffpad-pro/videos/` — 3 videos del carrusel de la ficha del RuffPad Pro (MP4 540×960, H.264) con su portada WebP del mismo nombre.
