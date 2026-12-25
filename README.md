@@ -16,3 +16,4 @@ Ojo: jsDelivr no sirve repos de GitHub de más de 50 MB ni archivos de más de 2
 - `ruffpad-pro/rp-al-detalle.webp` — foto numerada de la sección "Al detalle".
 - `puffycalm/` — fotos de las secciones de la ficha de la PuffyCalm (`pc-*.webp`, 800×800; Día 1 y Día 7 en 640×800) y `videos/` (3 MP4 540×960 con portada WebP; `llega-asi.mp4` sin audio, va en "Llega comprimida").
 - `fluffpaw/fp-*.webp` — fotos de las secciones de la ficha del FluffPaw (800×800).
+- `kitty-maze/km-*.webp` — fotos de las secciones de la ficha del Kitty Maze (800×800).
